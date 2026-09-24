@@ -16,4 +16,3 @@ flowchart LR
 - [[4.-Troubleshooting|4. Troubleshooting]] — Common symptoms, connectivity checks, expired pairing codes, SSL issues, and how to fix them.
 - [[5.-Settings|5. Settings]] — Detailed guide to the Beeline Settings Card: Device Pairing, QR Code modal, unpairing devices, Worker URL endpoint testing, destination folder picker, auto-check on Wi-Fi, and 30s background sync.
 - [[6.-Self-Hosting|6. Self-Hosting]] — How to deploy your own private Cloudflare Worker relay and KV/R2 storage with Wrangler and custom domains.
-- [[7.-Development-and-Testing|7. Development and Testing]] — Repository layout, running the end-to-end Node.js test suite, testing OpenSSL FFI decryption under LuaJIT/WSL, and running Lua AST syntax validation.
