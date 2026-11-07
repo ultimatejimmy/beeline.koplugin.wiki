@@ -1,6 +1,6 @@
 # Beeline Wiki
 
-Welcome to the Beeline wiki. Beeline is an end-to-end encrypted, zero-trust wireless file transfer plugin and edge relay for KOReader that lets you effortlessly send ebooks, documents, and library loan tokens (`.acsm`) from your computer or phone directly to your e-reader.
+Welcome to the Beeline wiki. Beeline is an end-to-end encrypted, zero-trust wireless file transfer plugin and edge relay for KOReader that lets you effortlessly send ebooks and documents from your computer or phone directly to your e-reader.
 
 ```mermaid
 flowchart LR
@@ -13,7 +13,7 @@ flowchart LR
 - [[1.-Installation|1. Installation]] — How to install Beeline via Storefront or manually, platform folder paths, system requirements, and KOReader Dispatcher shortcut actions.
 - [[2.-Usage|2. Usage]] — Connecting devices with the embedded QR code, live claiming, browser dropzone workflow, file reception dialogs, e-ink toasts, and non-touch D-pad navigation.
 - [[3.-Architecture-and-Security|3. Architecture and Security]] — Cryptographic specifications: zero-knowledge edge relay, AES-256-GCM + PBKDF2 envelopes, device ID derivation, and ephemeral storage.
-- [[4.-Troubleshooting|4. Troubleshooting]] — Common symptoms, connection verification, expired pairing codes, loan token errors, battery optimization, and recovery steps.
-- [[5.-Settings|5. Settings]] — Detailed guide to the two-tier UI: Main Screen (live QR, code generator, browser count) and Settings Dialog (Relay & Storage, Library Loans, Connection).
+- [[4.-Troubleshooting|4. Troubleshooting]] — Common symptoms, connection verification, expired pairing codes, battery optimization, and recovery steps.
+- [[5.-Settings|5. Settings]] — Detailed guide to the two-tier UI: Main Screen (live QR, code generator, browser count) and Settings Dialog (Relay & Storage, Connection).
 - [[6.-Self-Hosting|6. Self-Hosting]] — How to deploy your own private Cloudflare Worker relay and KV/R2 storage with Wrangler and custom domains.
 - [[7.-Development-and-Testing|7. Development and Testing]] — Test suites (worker E2E, OpenSSL envelope crypto, WSL runner, toast UI tests, localization) and release automation tooling.
