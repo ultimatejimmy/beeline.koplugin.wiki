@@ -4,15 +4,16 @@ Welcome to the Beeline wiki. Beeline is an end-to-end encrypted, zero-trust wire
 
 ```mermaid
 flowchart LR
-    A["Web Browser<br/>(Phone / PC)"] -->|"E2EE Upload"| B["Cloudflare Worker Relay<br/>(Zero-Knowledge Storage)"]
-    B -->|"Download & Decrypt"| C["KOReader Device<br/>(OpenSSL FFI)"]
+    A["Web Browser<br/>(Phone / PC)"] -->|"E2EE Upload<br/>(AES-256-GCM + PBKDF2)"| B["Cloudflare Worker Relay<br/>(Zero-Knowledge Ephemeral Storage)"]
+    B -->|"Download & Decrypt<br/>(OpenSSL FFI)"| C["KOReader Device<br/>(E-Reader Inbox)"]
 ```
 
 ## Documentation Index
 
-- [[1.-Installation|1. Installation]] — How to install Beeline via Storefront or manually, platform folder paths, requirements, and KOReader Dispatcher actions.
-- [[2.-Usage|2. Usage]] — Connecting devices, scanning QR codes, browser drag-and-drop workflow, file reception dialogs, and non-touch device navigation.
-- [[3.-Architecture-and-Security|3. Architecture and Security]] — Cryptographic specifications: zero-knowledge relay, client-side AES-256-GCM + PBKDF2 encryption, device ID derivation, and ephemeral storage.
-- [[4.-Troubleshooting|4. Troubleshooting]] — Common symptoms, connectivity checks, expired pairing codes, SSL issues, and how to fix them.
-- [[5.-Settings|5. Settings]] — Detailed guide to the Beeline Settings Card: Device Pairing, QR Code modal, unpairing devices, Worker URL endpoint testing, destination folder picker, auto-check on Wi-Fi, and 30s background sync.
+- [[1.-Installation|1. Installation]] — How to install Beeline via Storefront or manually, platform folder paths, system requirements, and KOReader Dispatcher shortcut actions.
+- [[2.-Usage|2. Usage]] — Connecting devices with the embedded QR code, live claiming, browser dropzone workflow, file reception dialogs, e-ink toasts, and non-touch D-pad navigation.
+- [[3.-Architecture-and-Security|3. Architecture and Security]] — Cryptographic specifications: zero-knowledge edge relay, AES-256-GCM + PBKDF2 envelopes, device ID derivation, and ephemeral storage.
+- [[4.-Troubleshooting|4. Troubleshooting]] — Common symptoms, connection verification, expired pairing codes, loan token errors, battery optimization, and recovery steps.
+- [[5.-Settings|5. Settings]] — Detailed guide to the two-tier UI: Main Screen (live QR, code generator, browser count) and Settings Dialog (Relay & Storage, Library Loans, Connection).
 - [[6.-Self-Hosting|6. Self-Hosting]] — How to deploy your own private Cloudflare Worker relay and KV/R2 storage with Wrangler and custom domains.
+- [[7.-Development-and-Testing|7. Development and Testing]] — Test suites (worker E2E, OpenSSL envelope crypto, WSL runner, toast UI tests, localization) and release automation tooling.
