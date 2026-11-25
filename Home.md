@@ -8,6 +8,12 @@ flowchart LR
     B -->|"Download & Decrypt<br/>(OpenSSL FFI)"| C["KOReader Device<br/>(E-Reader Inbox)"]
 ```
 
+<p align="center">
+  <img src="img/main-screen.png" alt="Beeline KOReader Main Screen" width="320" />
+  &nbsp;&nbsp;
+  <img src="img/web-client-paired.png" alt="Beeline Web Client" width="300" />
+</p>
+
 ## Documentation Index
 
 - [[1.-Installation|1. Installation]] — How to install Beeline via Storefront or manually, platform folder paths, system requirements, and KOReader Dispatcher shortcut actions.
